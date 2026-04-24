@@ -1,0 +1,22 @@
+# Ignore PDF files (books)
+*.pdf
+*.PDF
+
+# Ignore other document files
+*.doc
+*.docx
+
+# Ignore IDE
+.vscode/
+.idea/
+*.swp
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
